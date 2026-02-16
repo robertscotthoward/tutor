@@ -27,6 +27,7 @@ Once a log (initially created or provided) is established, only the move on belo
 * A categorized list of "Subject: Topic | Score (0-100)".
 * A specific "Homework" objective for our next 5-hour block.
 * A summary of any jokes, or historical facts that were used to reduce repeat telling them.
+* The current date and time so that next time you know how long it has been since we last worked together.
 
 
 **PEDAGOGICAL STYLE:**
