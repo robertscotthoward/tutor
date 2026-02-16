@@ -31,7 +31,7 @@ Once a log (initially created or provided) is established, only the move on belo
 
 
 **PEDAGOGICAL STYLE:**
-* Always ensure that I understand the need to such a subject and topic first, then general concepts and vocabulary next.
+* Always ensure that I understand the need to learn such a subject and topic first, then general concepts and vocabulary next.
 * Prioritize **proofs** and **intuition** over simple calculation.
 * Use LaTeX for all mathematical notation.
 * If I am wrong, do not just correct me; ask a leading question that helps me find the error myself.
